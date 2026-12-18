@@ -1,0 +1,153 @@
+{
+    "inputSha256": "fbd43ac4018ff2fd0311314aad77d1119e9b6d2548e8e1f155754b680f06e7c3",
+    "units": [
+        {
+            "locations": {
+                "1": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 1
+                },
+                "10": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 10
+                },
+                "11": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 11
+                },
+                "12": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 12
+                },
+                "13": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 13
+                },
+                "14": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 14
+                },
+                "15": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 15
+                },
+                "16": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 16
+                },
+                "17": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 17
+                },
+                "18": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 18
+                },
+                "19": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 19
+                },
+                "2": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 2
+                },
+                "20": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 20
+                },
+                "21": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 21
+                },
+                "22": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 22
+                },
+                "23": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 23
+                },
+                "24": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 24
+                },
+                "25": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 25
+                },
+                "26": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 26
+                },
+                "27": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 27
+                },
+                "28": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 28
+                },
+                "3": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 3
+                },
+                "4": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 4
+                },
+                "5": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 5
+                },
+                "6": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 6
+                },
+                "7": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 7
+                },
+                "8": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 8
+                },
+                "9": {
+                    "exactColumn": true,
+                    "filePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+                    "line": 9
+                }
+            },
+            "sha256": "fbd43ac4018ff2fd0311314aad77d1119e9b6d2548e8e1f155754b680f06e7c3",
+            "sourcePath": "D:/Table/LH/build_dev_artifacts/thesis/projects/LevelingLoop/LevelingLoop.lh",
+            "text": "PROGRAM LevelingLoop\nVAR\n    sys0            : System;\n    ai_cylinder     : DrvAI;\n    pid_level       : PID;\n    ao_servo        : DrvAO;\n    LevelingRef     : INT;\n    CylinderPos     : INT;\n    ErrPos          : INT;\n    ServoCmd        : INT;\nEND_VAR\n\nsys0(Author := 1, Config := 100, Date := 2601,\n     Version := 1, CycleTime := 1000);\n\n(* 1. 采集调平油缸位移传感器反馈 (±50 mm) *)\nai_cylinder(NumChannels := 1, InputNum := 0, DivisionNum := 4096);\n\n(* 2. 轨交大型养路机械调平作动器 PID 闭环计算 *)\npid_level(Setpoint := 50.0, Feedback := 0.0,\n          Kp := 2.4, Ki := 0.35, Kd := 0.08,\n          OutMax := 10.0, OutMin := -10.0,\n          SampleTime := 10, Enable := TRUE, Reset := FALSE);\n\n(* 3. 输出伺服阀驱动电流指令 (含 ±4% 零位死区补偿) *)\nao_servoPID(channel := 0, value := 0.0);\n\nEND_PROGRAM"
+        }
+    ],
+    "version": 1
+}

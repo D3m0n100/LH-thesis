@@ -1,0 +1,95 @@
+{
+    "bridge": {
+        "controllerToTarget": "unknown",
+        "parameters": {
+        },
+        "pcToController": "modbus"
+    },
+    "commParameters": {
+    },
+    "configuredDeviceId": "5b6985d5-4bca-4f42-a83c-799bca9a851e",
+    "controller": {
+        "modbusSlaveId": 1,
+        "model": "",
+        "routingParameters": {
+        },
+        "targetRoutingMode": "unknown"
+    },
+    "downloadArtifact": {
+        "artifactType": "dsl_custom",
+        "checksum": "",
+        "filePath": "",
+        "formatVersion": "",
+        "metadata": {
+        }
+    },
+    "dslMappings": [
+    ],
+    "dslScriptPath": "main.lh",
+    "lastModified": "",
+    "mainScriptPath": "main.lh",
+    "opcServer": {
+        "channelName": "CommPort",
+        "classicServerName": "LH Compatible OPC",
+        "deviceName": "COM1",
+        "enabled": false,
+        "exposeAlarms": false,
+        "exposeParameters": true,
+        "exposeStatus": true,
+        "exposeTagTable": true,
+        "exposeVariables": true,
+        "maxRegistersPerRequest": 1,
+        "metadata": {
+        },
+        "opcProgId": "Matrikon.OPC.Modbus",
+        "publishIntervalMs": 200,
+        "reconnectDelayMs": 10,
+        "retries": 2,
+        "rootDescription": "Modbus Root",
+        "serialMode": "19200,N,8,1",
+        "timeoutMs": 2000
+    },
+    "parameters": [
+    ],
+    "projectId": "8c802f75-fc6c-47e5-9ade-68362e22d0b7",
+    "projectName": "ExistingRepositorySample",
+    "protocol": "",
+    "providers": [
+    ],
+    "resources": [
+    ],
+    "schemaVersion": 4,
+    "scriptFiles": [
+        "comm_module.lh",
+        "control_module.lh",
+        "data_process.lh",
+        "display_module.lh",
+        "exca_module.lh",
+        "io_module.lh",
+        "main.lh",
+        "pid_test.lh",
+        "safety_module.lh",
+        "servo_pid.lh",
+        "system_init.lh",
+        "test_error1.lh",
+        "test_error2.lh",
+        "test_error3.lh",
+        "test_error4.lh"
+    ],
+    "target": {
+        "family": "TMS2812",
+        "linkProtocol": "unknown",
+        "model": "TMS320F2812",
+        "nodeId": "",
+        "parameters": {
+        }
+    },
+    "transport": {
+        "mode": "rtu",
+        "parameters": {
+        },
+        "protocol": "modbus"
+    },
+    "variables": [
+    ]
+}

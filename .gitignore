@@ -1,0 +1,24 @@
+# Oversized SQLite databases & WAL artifacts (e.g., 388 MB 1800s history.db)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+
+# Compiled binaries & build artifacts
+*.exe
+*.dll
+*.o
+*.obj
+*.pdb
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs & temporary files
+*.log
+~$*.docx
+*.tmp
+Thumbs.db
+.DS_Store

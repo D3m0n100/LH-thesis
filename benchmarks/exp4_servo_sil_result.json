@@ -1,0 +1,44 @@
+{
+  "step": {
+    "untuned": {
+      "kp": 38.0,
+      "ki": 4.0,
+      "kd": 0.0,
+      "deadzoneComp": 0.0,
+      "overshootPct": 9.16,
+      "settlingTimeS": 0.07,
+      "steadyErrorBeforeDistMm": 0.564,
+      "disturbanceMaxDevMm": 1.069,
+      "steadyErrorAfterDistMm": 0.944
+    },
+    "tuned": {
+      "kp": 26.0,
+      "ki": 12.0,
+      "kd": 0.35,
+      "deadzoneComp": 0.038,
+      "overshootPct": 1.66,
+      "settlingTimeS": 0.11,
+      "steadyErrorBeforeDistMm": 0.52,
+      "disturbanceMaxDevMm": 0.517,
+      "steadyErrorAfterDistMm": 0.132
+    }
+  },
+  "sine": {
+    "withoutDeadzoneComp": {
+      "kp": 32.0,
+      "ki": 10.0,
+      "kd": 0.25,
+      "deadzoneComp": 0.0,
+      "rmseMm": 2.584,
+      "maxAbsErrorMm": 3.434
+    },
+    "withDeadzoneComp": {
+      "kp": 32.0,
+      "ki": 10.0,
+      "kd": 0.25,
+      "deadzoneComp": 0.038,
+      "rmseMm": 1.555,
+      "maxAbsErrorMm": 2.211
+    }
+  }
+}

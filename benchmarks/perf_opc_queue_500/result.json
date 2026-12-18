@@ -1,0 +1,67 @@
+{
+    "binarySha256": "f867769b10e4312843387f1ed8c871c7ab85a3d69cc6c5e2950dd3f730c8c06d",
+    "boundary": "Isolated simulation, no real controller, OPC service, user history database or product capacity promise",
+    "buildType": "Debug",
+    "compiler": "8.1.0",
+    "exitCode": 0,
+    "finalResources": {
+        "gdiObjects": 2,
+        "handles": 220,
+        "hostAvailablePhysicalBytes": 10334879744,
+        "hostTotalPhysicalBytes": 16505966592,
+        "memoryReadable": true,
+        "peakPrivateBytes": 8323072,
+        "peakWorkingSetBytes": 17760256,
+        "privateBytes": 4849664,
+        "processCpuMs": 1406.25,
+        "sqlConnections": 0,
+        "userObjects": 10,
+        "workingSetBytes": 17756160
+    },
+    "generatedUtc": "2026-12-05T07:29:34.150Z",
+    "initialResources": {
+        "gdiObjects": 2,
+        "handles": 203,
+        "hostAvailablePhysicalBytes": 10344525824,
+        "hostTotalPhysicalBytes": 16505966592,
+        "memoryReadable": true,
+        "peakPrivateBytes": 8323072,
+        "peakWorkingSetBytes": 17100800,
+        "privateBytes": 4816896,
+        "processCpuMs": 1406.25,
+        "sqlConnections": 0,
+        "userObjects": 8,
+        "workingSetBytes": 17096704
+    },
+    "logging": {
+        "droppedMessages": 0,
+        "firstDrop": "",
+        "lastDrop": "",
+        "queuedBytes": 0,
+        "terminalPolicy": "reserved-capacity-then-stderr"
+    },
+    "logicalProcessors": 16,
+    "measurement": {
+        "artificialConsumerDelayMs": 1,
+        "configuredForwardingLimit": 128,
+        "conserved": true,
+        "delivered": 129,
+        "dropped": 371,
+        "elapsedMs": 252,
+        "heartbeatWithInjectedStall": {
+            "heartbeats": 6,
+            "maxLatenessMs": 1241,
+            "p50LatenessMs": 1,
+            "p95LatenessMs": 1241,
+            "p99LatenessMs": 1241
+        },
+        "peakPendingObserved": 127,
+        "requested": 500,
+        "stopped": true,
+        "visibleErrorSignals": 1
+    },
+    "mode": "opc-queue",
+    "os": "Windows 10 Version 2009",
+    "platform": "windows",
+    "qt": "5.15.2"
+}

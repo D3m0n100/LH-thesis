@@ -1,0 +1,9 @@
+# LH compiler generated file
+# Source	D:\Table\LH\build_dev_artifacts\thesis\projects\LevelingLoop\build_output\configuration\generations\5978e570-36dd-490d-88bd-af08961d3209\.compiler_staging\LevelingLoop_assembled.lh
+# GeneratedAt	2026-12-09T15:55:28
+# Columns	key	value
+output	D:\Table\LH\build_dev_artifacts\thesis\projects\LevelingLoop\build_output\configuration\generations\5978e570-36dd-490d-88bd-af08961d3209\main.code
+instruction_count	3
+memory_units	174
+status	failed
+error	第 26 行: 未声明的功能块实例: ao_servoPID

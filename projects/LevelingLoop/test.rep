@@ -1,0 +1,16 @@
+# LH compiler generated file
+# Source	d:\Table\LH\third_party\custom_dsp_language\compile\lh_programs\pid_test.lh
+# GeneratedAt	2026-12-09T15:48:00
+# Columns	key	value
+output	d:\Table\LH\build_dev_artifacts\thesis\projects\LevelingLoop\test.code
+instruction_count	3
+memory_units	194
+status	failed
+compile_only	1
+target_execution_confirmed	0
+warning	赋值写回尚未通过目标固件验证，当前产物不可下载或运行。
+error	第 4 行: 变量 'setpoint' 初始化写回的目标指令契约未定义，禁止生成无效果的初始化
+error	第 5 行: 变量 'feedback' 初始化写回的目标指令契约未定义，禁止生成无效果的初始化
+error	第 6 行: 变量 'output' 初始化写回的目标指令契约未定义，禁止生成无效果的初始化
+error	第 19 行: 功能块 'PID' 参数 'Setpoint' 的值无法在编译期求值为有效常量
+error	第 24 行: 功能块 'DrvAO' 参数 'value' 的值无法在编译期求值为有效常量

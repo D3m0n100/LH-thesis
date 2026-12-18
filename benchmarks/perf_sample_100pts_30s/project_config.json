@@ -1,0 +1,980 @@
+{
+    "bridge": {
+        "controllerToTarget": "unknown",
+        "parameters": {
+        },
+        "pcToController": "modbus"
+    },
+    "commParameters": {
+    },
+    "configuredDeviceId": "41b53920-6ec1-4a3f-86f1-69915b3b40d2",
+    "controller": {
+        "modbusSlaveId": 1,
+        "model": "",
+        "routingParameters": {
+        },
+        "targetRoutingMode": "unknown"
+    },
+    "downloadArtifact": {
+        "artifactType": "dsl_custom",
+        "checksum": "",
+        "filePath": "",
+        "formatVersion": "",
+        "metadata": {
+        }
+    },
+    "dslMappings": [
+    ],
+    "dslScriptPath": "",
+    "lastModified": "",
+    "mainScriptPath": "",
+    "opcServer": {
+        "channelName": "CommPort",
+        "classicServerName": "LH Compatible OPC",
+        "deviceName": "COM1",
+        "enabled": false,
+        "exposeAlarms": false,
+        "exposeParameters": true,
+        "exposeStatus": true,
+        "exposeTagTable": true,
+        "exposeVariables": true,
+        "maxRegistersPerRequest": 1,
+        "metadata": {
+        },
+        "opcProgId": "Matrikon.OPC.Modbus",
+        "publishIntervalMs": 200,
+        "reconnectDelayMs": 10,
+        "retries": 2,
+        "rootDescription": "Modbus Root",
+        "serialMode": "19200,N,8,1",
+        "timeoutMs": 2000
+    },
+    "parameters": [
+    ],
+    "projectId": "eb440006-3921-457e-88e5-9d336d1b891d",
+    "projectName": "IsolatedPerformanceFixture",
+    "protocol": "",
+    "providers": [
+        {
+            "channelName": "benchmark.0000",
+            "id": "benchmark.0000",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0001",
+            "id": "benchmark.0001",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0002",
+            "id": "benchmark.0002",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0003",
+            "id": "benchmark.0003",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0004",
+            "id": "benchmark.0004",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0005",
+            "id": "benchmark.0005",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0006",
+            "id": "benchmark.0006",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0007",
+            "id": "benchmark.0007",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0008",
+            "id": "benchmark.0008",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0009",
+            "id": "benchmark.0009",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0010",
+            "id": "benchmark.0010",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0011",
+            "id": "benchmark.0011",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0012",
+            "id": "benchmark.0012",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0013",
+            "id": "benchmark.0013",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0014",
+            "id": "benchmark.0014",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0015",
+            "id": "benchmark.0015",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0016",
+            "id": "benchmark.0016",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0017",
+            "id": "benchmark.0017",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0018",
+            "id": "benchmark.0018",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0019",
+            "id": "benchmark.0019",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0020",
+            "id": "benchmark.0020",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0021",
+            "id": "benchmark.0021",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0022",
+            "id": "benchmark.0022",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0023",
+            "id": "benchmark.0023",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0024",
+            "id": "benchmark.0024",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0025",
+            "id": "benchmark.0025",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0026",
+            "id": "benchmark.0026",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0027",
+            "id": "benchmark.0027",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0028",
+            "id": "benchmark.0028",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0029",
+            "id": "benchmark.0029",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0030",
+            "id": "benchmark.0030",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0031",
+            "id": "benchmark.0031",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0032",
+            "id": "benchmark.0032",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0033",
+            "id": "benchmark.0033",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0034",
+            "id": "benchmark.0034",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0035",
+            "id": "benchmark.0035",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0036",
+            "id": "benchmark.0036",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0037",
+            "id": "benchmark.0037",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0038",
+            "id": "benchmark.0038",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0039",
+            "id": "benchmark.0039",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0040",
+            "id": "benchmark.0040",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0041",
+            "id": "benchmark.0041",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0042",
+            "id": "benchmark.0042",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0043",
+            "id": "benchmark.0043",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0044",
+            "id": "benchmark.0044",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0045",
+            "id": "benchmark.0045",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0046",
+            "id": "benchmark.0046",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0047",
+            "id": "benchmark.0047",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0048",
+            "id": "benchmark.0048",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0049",
+            "id": "benchmark.0049",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0050",
+            "id": "benchmark.0050",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0051",
+            "id": "benchmark.0051",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0052",
+            "id": "benchmark.0052",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0053",
+            "id": "benchmark.0053",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0054",
+            "id": "benchmark.0054",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0055",
+            "id": "benchmark.0055",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0056",
+            "id": "benchmark.0056",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0057",
+            "id": "benchmark.0057",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0058",
+            "id": "benchmark.0058",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0059",
+            "id": "benchmark.0059",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0060",
+            "id": "benchmark.0060",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0061",
+            "id": "benchmark.0061",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0062",
+            "id": "benchmark.0062",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0063",
+            "id": "benchmark.0063",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0064",
+            "id": "benchmark.0064",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0065",
+            "id": "benchmark.0065",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0066",
+            "id": "benchmark.0066",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0067",
+            "id": "benchmark.0067",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0068",
+            "id": "benchmark.0068",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0069",
+            "id": "benchmark.0069",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0070",
+            "id": "benchmark.0070",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0071",
+            "id": "benchmark.0071",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0072",
+            "id": "benchmark.0072",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0073",
+            "id": "benchmark.0073",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0074",
+            "id": "benchmark.0074",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0075",
+            "id": "benchmark.0075",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0076",
+            "id": "benchmark.0076",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0077",
+            "id": "benchmark.0077",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0078",
+            "id": "benchmark.0078",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0079",
+            "id": "benchmark.0079",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0080",
+            "id": "benchmark.0080",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0081",
+            "id": "benchmark.0081",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0082",
+            "id": "benchmark.0082",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0083",
+            "id": "benchmark.0083",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0084",
+            "id": "benchmark.0084",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0085",
+            "id": "benchmark.0085",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0086",
+            "id": "benchmark.0086",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0087",
+            "id": "benchmark.0087",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0088",
+            "id": "benchmark.0088",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0089",
+            "id": "benchmark.0089",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0090",
+            "id": "benchmark.0090",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0091",
+            "id": "benchmark.0091",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0092",
+            "id": "benchmark.0092",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0093",
+            "id": "benchmark.0093",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0094",
+            "id": "benchmark.0094",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0095",
+            "id": "benchmark.0095",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0096",
+            "id": "benchmark.0096",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0097",
+            "id": "benchmark.0097",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0098",
+            "id": "benchmark.0098",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        },
+        {
+            "channelName": "benchmark.0099",
+            "id": "benchmark.0099",
+            "metadata": {
+            },
+            "periodMs": 1000,
+            "priority": 128,
+            "unit": ""
+        }
+    ],
+    "resources": [
+    ],
+    "schemaVersion": 4,
+    "scriptFiles": [
+    ],
+    "target": {
+        "family": "TMS2812",
+        "linkProtocol": "unknown",
+        "model": "TMS320F2812",
+        "nodeId": "",
+        "parameters": {
+        }
+    },
+    "transport": {
+        "mode": "rtu",
+        "parameters": {
+        },
+        "protocol": "modbus"
+    },
+    "variables": [
+    ]
+}

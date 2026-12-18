@@ -1,0 +1,187 @@
+{
+    "bridge": {
+        "controllerToTarget": "unknown",
+        "parameters": {
+        },
+        "pcToController": "virtual"
+    },
+    "commParameters": {
+    },
+    "configuredDeviceId": "f1e2d3c4-b5a6-4798-8a0b-fedcba987654",
+    "controller": {
+        "modbusSlaveId": 1,
+        "model": "TMS320F2812",
+        "routingParameters": {
+        },
+        "targetRoutingMode": "unknown"
+    },
+    "downloadArtifact": {
+        "artifactType": "dsl_custom",
+        "checksum": "",
+        "filePath": "",
+        "formatVersion": "",
+        "metadata": {
+        }
+    },
+    "dslMappings": [
+    ],
+    "dslScriptPath": "LevelingLoop.lh",
+    "lastModified": "2026-12-09T15:55:27",
+    "mainScriptPath": "LevelingLoop.lh",
+    "opcServer": {
+        "channelName": "CommPort",
+        "classicServerName": "LH Compatible OPC",
+        "deviceName": "COM1",
+        "enabled": false,
+        "exposeAlarms": false,
+        "exposeParameters": true,
+        "exposeStatus": true,
+        "exposeTagTable": true,
+        "exposeVariables": true,
+        "maxRegistersPerRequest": 1,
+        "metadata": {
+        },
+        "opcProgId": "Matrikon.OPC.Modbus",
+        "publishIntervalMs": 200,
+        "reconnectDelayMs": 10,
+        "retries": 2,
+        "rootDescription": "Modbus Root",
+        "serialMode": "115200,N,8,1",
+        "timeoutMs": 500
+    },
+    "parameters": [
+        {
+            "confirmed": true,
+            "currentValue": "2.4",
+            "dataType": "REAL",
+            "defaultValue": "2.4",
+            "id": "servo.kp",
+            "maxValue": "20.0",
+            "metadata": {
+            },
+            "minValue": "0.0",
+            "name": "Kp_Level",
+            "onlineEditable": true,
+            "unit": ""
+        },
+        {
+            "confirmed": true,
+            "currentValue": "0.35",
+            "dataType": "REAL",
+            "defaultValue": "0.35",
+            "id": "servo.ki",
+            "maxValue": "10.0",
+            "metadata": {
+            },
+            "minValue": "0.0",
+            "name": "Ki_Level",
+            "onlineEditable": true,
+            "unit": ""
+        },
+        {
+            "confirmed": true,
+            "currentValue": "0.08",
+            "dataType": "REAL",
+            "defaultValue": "0.08",
+            "id": "servo.kd",
+            "maxValue": "5.0",
+            "metadata": {
+            },
+            "minValue": "0.0",
+            "name": "Kd_Level",
+            "onlineEditable": true,
+            "unit": ""
+        },
+        {
+            "confirmed": true,
+            "currentValue": "4.0",
+            "dataType": "REAL",
+            "defaultValue": "4.0",
+            "id": "servo.deadzone",
+            "maxValue": "15.0",
+            "metadata": {
+            },
+            "minValue": "0.0",
+            "name": "DeadzoneComp",
+            "onlineEditable": true,
+            "unit": "%"
+        },
+        {
+            "confirmed": true,
+            "currentValue": "50.0",
+            "dataType": "REAL",
+            "defaultValue": "50.0",
+            "id": "servo.pos_limit",
+            "maxValue": "50.0",
+            "metadata": {
+            },
+            "minValue": "0.0",
+            "name": "PosLimit",
+            "onlineEditable": true,
+            "unit": "mm"
+        }
+    ],
+    "projectId": "a1b2c3d4-e5f6-47a8-9b0c-1234567890ab",
+    "projectName": "LevelingLoop",
+    "protocol": "virtual",
+    "providers": [
+        {
+            "channelName": "LevelingRef",
+            "id": "servo.ref",
+            "metadata": {
+            },
+            "periodMs": 30,
+            "priority": 128,
+            "unit": "mm"
+        },
+        {
+            "channelName": "CylinderPos",
+            "id": "servo.pos",
+            "metadata": {
+            },
+            "periodMs": 30,
+            "priority": 128,
+            "unit": "mm"
+        },
+        {
+            "channelName": "ServoCmd",
+            "id": "servo.cmd",
+            "metadata": {
+            },
+            "periodMs": 30,
+            "priority": 128,
+            "unit": "mA"
+        },
+        {
+            "channelName": "ErrPos",
+            "id": "servo.err",
+            "metadata": {
+            },
+            "periodMs": 30,
+            "priority": 128,
+            "unit": "mm"
+        }
+    ],
+    "resources": [
+    ],
+    "schemaVersion": 4,
+    "scriptFiles": [
+        "LevelingLoop.lh"
+    ],
+    "target": {
+        "family": "TMS2812",
+        "linkProtocol": "unknown",
+        "model": "TMS320F2812",
+        "nodeId": "",
+        "parameters": {
+        }
+    },
+    "transport": {
+        "mode": "virtual",
+        "parameters": {
+        },
+        "protocol": "virtual"
+    },
+    "variables": [
+    ]
+}

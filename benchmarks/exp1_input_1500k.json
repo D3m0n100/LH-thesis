@@ -1,0 +1,24 @@
+{
+    "editorSetScriptMs": 1034,
+    "elapsedMs": 3408,
+    "inputBytes": 1572869,
+    "inputFiles": 1,
+    "inventory": [
+        {
+            "bytes": 1572869,
+            "file": "0.lh",
+            "sha256": "25fddde147e5a929ee210f4eb74dc10259217f537b5bc5121d9748dd21c15021"
+        }
+    ],
+    "kind": "synthetic",
+    "largestFileBytes": 1572869,
+    "layer": "current production editor and preparation entry; synthetic comments do not establish general capacity",
+    "peakWorkingSetBytes": "109711360",
+    "preparationCancellation": "not exposed by current synchronous entry; timer delay is not cancellation latency",
+    "prepareError": "",
+    "prepareMs": 2341,
+    "prepareSucceeded": true,
+    "readDecodeMs": 2,
+    "readError": "",
+    "timerDispatchDelayMs": 3377
+}

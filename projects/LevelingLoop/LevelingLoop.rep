@@ -1,0 +1,9 @@
+# LH compiler generated file
+# Source	d:\Table\LH\build_dev_artifacts\thesis\projects\LevelingLoop\LevelingLoop.lh
+# GeneratedAt	2026-12-09T15:48:06
+# Columns	key	value
+output	d:\Table\LH\build_dev_artifacts\thesis\projects\LevelingLoop\LevelingLoop.code
+instruction_count	4
+memory_units	174
+status	success
+error_count	0

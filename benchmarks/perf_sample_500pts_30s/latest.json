@@ -1,0 +1,23 @@
+{
+    "committed": 8500,
+    "elapsedMs": 29015,
+    "flushFailures": 0,
+    "gdiObjects": 40,
+    "handles": 481,
+    "hostAvailablePhysicalBytes": 10152185856,
+    "hostTotalPhysicalBytes": 16505966592,
+    "loggerDropped": 0,
+    "memoryReadable": true,
+    "peakPrivateBytes": 179113984,
+    "peakWorkingSetBytes": 165175296,
+    "privateBytes": 179113984,
+    "processCpuMs": 10734.375,
+    "produced": 8500,
+    "sqlConnections": 1,
+    "uiMaxLatenessMs": 39,
+    "uiP95LatenessMs": 5,
+    "userObjects": 52,
+    "workerDropped": 0,
+    "workerPending": 0,
+    "workingSetBytes": 165171200
+}

@@ -1,0 +1,300 @@
+# LH compiler generated file
+# Source	D:\Table\LH\build_dev_artifacts\thesis\benchmarks\perf_input\project\build_output\configuration\generations\7e443d31-5bc4-43ba-8060-106eb2912f39\.compiler_staging\main_assembled.lh
+# GeneratedAt	2026-12-05T15:29:40
+# Columns	key	value
+output	D:\Table\LH\build_dev_artifacts\thesis\benchmarks\perf_input\project\build_output\configuration\generations\7e443d31-5bc4-43ba-8060-106eb2912f39\main.code
+instruction_count	267
+memory_units	4223
+status	failed
+compile_only	1
+target_execution_confirmed	0
+warning	赋值写回尚未通过目标固件验证，当前产物不可下载或运行。
+error	功能块 'System' 只能被调用一次
+error	第 10 行: 功能块 'CommCANInit' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 11 行: 功能块 'CommGPRS' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 12 行: 功能块 'CommJ1939Trans' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 13 行: 功能块 'CommTrans' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 14 行: 功能块 'CommWatch' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 50 行: 暂不支持数组类型 'ARRAY[0..7]OFINT'，禁止生成控制代码
+error	第 51 行: 暂不支持数组类型 'ARRAY[0..7]OFINT'，禁止生成控制代码
+error	第 89 行: 重复声明变量 'system'
+error	第 92 行: 功能块 'Timer' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 93 行: 功能块 'Timer' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 94 行: 功能块 'Timer' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 97 行: 功能块 'Counter' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 98 行: 功能块 'Counter' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 101 行: 功能块 'Add' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 102 行: 功能块 'Sub' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 103 行: 功能块 'Mul' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 104 行: 功能块 'Div' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 107 行: 功能块 'GT' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 108 行: 功能块 'LT' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 109 行: 功能块 'EQ' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 112 行: 功能块 'And' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 113 行: 功能块 'Or' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 114 行: 功能块 'Not' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 156 行: 重复声明变量 'system'
+error	第 159 行: 功能块 'IntBuild' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 160 行: 功能块 'IntConstBuild' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 161 行: 功能块 'IntDirectBuild' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 164 行: 功能块 'FloatBuild' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 165 行: 功能块 'FloatConstBuild' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 168 行: 功能块 'IntComp' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 169 行: 功能块 'FloatComp' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 172 行: 功能块 'IntMax' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 173 行: 功能块 'IntMin' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 174 行: 功能块 'FloatMax' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 175 行: 功能块 'FloatMin' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 178 行: 功能块 'IntLimt' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 179 行: 功能块 'FloatLimt' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 180 行: 功能块 'FloatVariLimt' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 183 行: 功能块 'IntBuffOper' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 184 行: 功能块 'FloatBuffOper' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 185 行: 功能块 'IntBuffLogicOper' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 188 行: 功能块 'IntModOper' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 191 行: 功能块 'FilterBW' 尚未完善契约定义 (已保存 LM 功能候选证据；LH 固件版本对应的指令、引用和字段布局尚未核实)，禁止生成控制代码
+error	第 192 行: 功能块 'FloatRoughFilter' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 195 行: 功能块 'DataRedundancy' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 196 行: 功能块 'DealInUnify' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 197 行: 功能块 'DealOutUnify' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 198 行: 功能块 'DealToData' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 199 行: 功能块 'DealToSwit' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 223 行: 重复声明变量 'system'
+error	第 228 行: 功能块 'KeyScan' 尚未完善契约定义 (已保存 LM 功能候选证据；LH 固件版本对应的指令、引用和字段布局尚未核实)，禁止生成控制代码
+error	第 233 行: 功能块 'M600TextDisp' 尚未完善契约定义 (已保存 LM 功能候选证据；LH 固件版本对应的指令、引用和字段布局尚未核实)，禁止生成控制代码
+error	第 234 行: 功能块 'M600ProgressBar' 尚未完善契约定义 (已保存 LM 功能候选证据；LH 固件版本对应的指令、引用和字段布局尚未核实)，禁止生成控制代码
+error	第 239 行: 功能块 'SCIDispInit' 尚未完善契约定义 (已保存 LM 功能候选证据；LH 固件版本对应的指令、引用和字段布局尚未核实)，禁止生成控制代码
+error	第 244 行: 功能块 'EXCACycDisp' 尚未完善契约定义 (已保存 LM 功能候选证据；LH 固件版本对应的指令、引用和字段布局尚未核实)，禁止生成控制代码
+error	第 315 行: 重复声明变量 'system'
+error	第 320 行: 功能块 'EXCAKeyParamt' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 321 行: 功能块 'EXCAModifyParamt' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 322 行: 功能块 'EXCAOperComp' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 323 行: 功能块 'EXCASpdUnify' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 324 行: 功能块 'EXCATMaintain' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 386 行: 变量 'MODE_IDLE' 初始化写回的目标指令契约未定义，禁止生成无效果的初始化
+error	第 387 行: 变量 'MODE_STANDARD' 初始化写回的目标指令契约未定义，禁止生成无效果的初始化
+error	第 388 行: 变量 'MODE_ECONOMY' 初始化写回的目标指令契约未定义，禁止生成无效果的初始化
+error	第 389 行: 变量 'MODE_POWER' 初始化写回的目标指令契约未定义，禁止生成无效果的初始化
+error	第 394 行: 重复声明变量 'system'
+error	第 453 行: 重复声明变量 'system'
+error	第 454 行: 变量 'setpoint' 初始化写回的目标指令契约未定义，禁止生成无效果的初始化
+error	第 455 行: 变量 'feedback' 初始化写回的目标指令契约未定义，禁止生成无效果的初始化
+error	第 456 行: 变量 'output' 初始化写回的目标指令契约未定义，禁止生成无效果的初始化
+error	第 464 行: 重复声明变量 'system'
+error	第 467 行: 功能块 'FloatBelowWatch' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 468 行: 功能块 'FloatOverWatch' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 471 行: 功能块 'PasswordVerify2' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 474 行: 功能块 'EXCASFC' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 477 行: 功能块 'EXCAIntCheck' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 480 行: 重复声明变量 'temperatureValue'
+error	第 481 行: 重复声明变量 'pressureValue'
+error	第 482 行: 重复声明变量 'flowValue'
+error	第 505 行: 重复声明变量 'system'
+error	第 506 行: 重复声明变量 'setpoint'
+error	第 507 行: 重复声明变量 'feedback'
+error	第 508 行: 重复声明变量 'output'
+error	第 516 行: 重复声明变量 'system'
+error	第 519 行: 功能块 'Task' 尚未完善契约定义 (已保存 LM 功能候选证据；LH 固件版本对应的指令、引用和字段布局尚未核实)，禁止生成控制代码
+error	第 520 行: 功能块 'Task' 尚未完善契约定义 (已保存 LM 功能候选证据；LH 固件版本对应的指令、引用和字段布局尚未核实)，禁止生成控制代码
+error	第 521 行: 功能块 'Task' 尚未完善契约定义 (已保存 LM 功能候选证据；LH 固件版本对应的指令、引用和字段布局尚未核实)，禁止生成控制代码
+error	第 524 行: 功能块 'ParamtEngBuild' 尚未完善契约定义 (参数契约未定义；空参数表不表示完整功能)，禁止生成控制代码
+error	第 532 行: 变量 'x' 初始化写回的目标指令契约未定义，禁止生成无效果的初始化
+error	第 536 行: 变量 'val' 初始化写回的目标指令契约未定义，禁止生成无效果的初始化
+error	第 541 行: 重复声明变量 'val'
+error	第 545 行: 暂不支持数组类型 'ARRAY[0..7]OFINT'，禁止生成控制代码
+error	第 580 行: 重复声明变量 'system'
+error	第 585 行: 重复声明变量 'systemError'
+error	第 633 行: 变量 'STATE_INIT' 初始化写回的目标指令契约未定义，禁止生成无效果的初始化
+error	第 634 行: 变量 'STATE_IDLE' 初始化写回的目标指令契约未定义，禁止生成无效果的初始化
+error	第 635 行: 变量 'STATE_RUNNING' 初始化写回的目标指令契约未定义，禁止生成无效果的初始化
+error	第 636 行: 变量 'STATE_STOPPING' 初始化写回的目标指令契约未定义，禁止生成无效果的初始化
+error	第 637 行: 变量 'STATE_ERROR' 初始化写回的目标指令契约未定义，禁止生成无效果的初始化
+error	第 638 行: 变量 'STATE_MAINTENANCE' 初始化写回的目标指令契约未定义，禁止生成无效果的初始化
+error	第 651 行: 重复声明变量 'safetyOK'
+error	第 661 行: 重复声明变量 'keyPressed'
+error	第 680 行: 暂不支持变量赋值/拷贝指令: 'currentState := STATE_INIT'
+error	第 681 行: 暂不支持变量赋值/拷贝指令: 'nextState := STATE_INIT'
+error	第 744 行: 暂不支持变量赋值/拷贝指令: 'currentState := STATE_IDLE'
+error	第 753 行: 暂不支持控制流语句 CaseStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 896 行: 无法常量折叠的表达式赋值，暂不支持运行时求值指令: 'mainCycleCounter'
+error	第 897 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 904 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 909 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 914 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 984 行: 未声明的功能块实例: canInit
+error	第 992 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1016 行: 未声明的功能块实例: gprsComm
+error	第 1033 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1059 行: 常量赋值的值 61444 超出 INT 有效范围 [-32768, 32767]
+error	第 1064 行: 未声明的功能块实例: j1939Trans
+error	第 1073 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1095 行: 暂不支持数组元素访问或赋值: 'txBuffer[0]'
+error	第 1096 行: 暂不支持数组元素访问或赋值: 'txBuffer[1]'
+error	第 1097 行: 暂不支持数组元素访问或赋值: 'txBuffer[2]'
+error	第 1098 行: 暂不支持数组元素访问或赋值: 'txBuffer[3]'
+error	第 1099 行: 暂不支持数组元素访问或赋值: 'txBuffer[4]'
+error	第 1100 行: 暂不支持数组元素访问或赋值: 'txBuffer[5]'
+error	第 1101 行: 暂不支持数组元素访问或赋值: 'txBuffer[6]'
+error	第 1102 行: 暂不支持数组元素访问或赋值: 'txBuffer[7]'
+error	第 1105 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1125 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1151 行: 未声明的功能块实例: commWatch
+error	第 1159 行: 无法常量折叠的表达式赋值，暂不支持运行时求值指令: 'heartbeatTimer'
+error	第 1160 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1167 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1178 行: 暂不支持数组元素作为右值赋值: 'rxData1'
+error	第 1179 行: 暂不支持数组元素作为右值赋值: 'rxData2'
+error	第 1180 行: 暂不支持数组元素作为右值赋值: 'rxData3'
+error	第 1181 行: 暂不支持数组元素作为右值赋值: 'rxData4'
+error	第 1184 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1205 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1220 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1239 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1247 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1257 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1327 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1336 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1348 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1352 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1363 行: 暂不支持控制流语句 CaseStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1378 行: 暂不支持控制流语句 CaseStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1394 行: 暂不支持控制流语句 ForStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1404 行: 暂不支持控制流语句 WhileStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1413 行: 未声明的功能块实例: timer_main
+error	第 1416 行: 未声明的功能块实例: timer_delay
+error	第 1417 行: 未声明的功能块实例: timer_pulse
+error	第 1419 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1425 行: 未声明的功能块实例: counter_cycle
+error	第 1429 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1433 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1441 行: 未声明的功能块实例: add_block
+error	第 1444 行: 未声明的功能块实例: sub_block
+error	第 1447 行: 未声明的功能块实例: mul_block
+error	第 1450 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1461 行: 未声明的功能块实例: compare_gt
+error	第 1464 行: 未声明的功能块实例: compare_lt
+error	第 1467 行: 未声明的功能块实例: compare_eq
+error	第 1470 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1482 行: 未声明的功能块实例: and_gate
+error	第 1485 行: 未声明的功能块实例: or_gate
+error	第 1488 行: 未声明的功能块实例: not_gate
+error	第 1491 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1497 行: 暂不支持函数调用表达式作为右值: 'INT_TO_REAL'
+error	第 1500 行: 暂不支持函数调用表达式作为右值: 'REAL_TO_INT'
+error	第 1503 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1510 行: 无法常量折叠的表达式赋值，暂不支持运行时求值指令: 'boolValue'
+error	第 1516 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1522 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1529 行: 暂不支持控制流语句 CaseStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1557 行: 未声明的功能块实例: intBuilder
+error	第 1561 行: 未声明的功能块实例: intConst100
+error	第 1564 行: 未声明的功能块实例: intDirect
+error	第 1571 行: 未声明的功能块实例: floatBuilder
+error	第 1575 行: 未声明的功能块实例: floatConst25_5
+error	第 1581 行: 未声明的功能块实例: intCompare
+error	第 1585 行: 未声明的功能块实例: floatCompare
+error	第 1591 行: 未声明的功能块实例: intMaxSelector
+error	第 1595 行: 未声明的功能块实例: intMinSelector
+error	第 1599 行: 未声明的功能块实例: floatMaxSelector
+error	第 1603 行: 未声明的功能块实例: floatMinSelector
+error	第 1610 行: 未声明的功能块实例: intLimiter
+error	第 1614 行: 未声明的功能块实例: floatLimiter
+error	第 1618 行: 未声明的功能块实例: floatVariLimiter
+error	第 1625 行: 未声明的功能块实例: intBuffer
+error	第 1628 行: 未声明的功能块实例: floatBuffer
+error	第 1631 行: 未声明的功能块实例: intLogicBuffer
+error	第 1636 行: 未声明的功能块实例: intModOper
+error	第 1643 行: 未声明的功能块实例: bwFilter
+error	第 1647 行: 未声明的功能块实例: roughFilter
+error	第 1653 行: 未声明的功能块实例: dataRedundancy
+error	第 1660 行: 未声明的功能块实例: dealInUnify
+error	第 1663 行: 未声明的功能块实例: dealOutUnify
+error	第 1666 行: 未声明的功能块实例: dealToData
+error	第 1669 行: 未声明的功能块实例: dealToSwit
+error	第 1759 行: 未声明的功能块实例: keyScan
+error	第 1767 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1816 行: 未声明的功能块实例: textDisplay
+error	第 1826 行: 未声明的功能块实例: textDisplay
+error	第 1836 行: 未声明的功能块实例: textDisplay
+error	第 1846 行: 未声明的功能块实例: textDisplay
+error	第 1863 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1876 行: 未声明的功能块实例: progressBar
+error	第 1893 行: 常量赋值的值 115200 超出 INT 有效范围 [-32768, 32767]
+error	第 1895 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1921 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1957 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1964 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 1999 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2006 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2013 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2020 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2027 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2033 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2039 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2044 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2088 行: 暂不支持变量赋值/拷贝指令: 'workMode := MODE_STANDARD'
+error	第 2109 行: 未声明的功能块实例: keyParam
+error	第 2118 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2124 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2131 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2148 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2165 行: 未声明的功能块实例: modifyParam
+error	第 2185 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2195 行: 未声明的功能块实例: operComp
+error	第 2203 行: 无法常量折叠的表达式赋值，暂不支持运行时求值指令: 'armSpeed'
+error	第 2204 行: 无法常量折叠的表达式赋值，暂不支持运行时求值指令: 'boomSpeed'
+error	第 2205 行: 无法常量折叠的表达式赋值，暂不支持运行时求值指令: 'bucketSpeed'
+error	第 2206 行: 无法常量折叠的表达式赋值，暂不支持运行时求值指令: 'rotationSpeed'
+error	第 2220 行: 未声明的功能块实例: spdUnify
+error	第 2229 行: 暂不支持控制流语句 CaseStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2277 行: 无法常量折叠的表达式赋值，暂不支持运行时求值指令: 'nextMaintHours'
+error	第 2279 行: 未声明的功能块实例: tMaintain
+error	第 2287 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2304 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2312 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2320 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2333 行: 暂不支持控制流语句 CaseStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2361 行: 无法常量折叠的表达式赋值，暂不支持运行时求值指令: 'armSpeed'
+error	第 2362 行: 无法常量折叠的表达式赋值，暂不支持运行时求值指令: 'boomSpeed'
+error	第 2363 行: 无法常量折叠的表达式赋值，暂不支持运行时求值指令: 'bucketSpeed'
+error	第 2364 行: 无法常量折叠的表达式赋值，暂不支持运行时求值指令: 'rotationSpeed'
+error	第 2371 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2380 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2387 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2398 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2495 行: 功能块 'DrvDO' 参数 'OutputWord' 的值无法在编译期求值为有效常量
+error	第 2516 行: 功能块 'DrvT2PeriodIn' 参数 'Mask'的值 65535 超出 INT 有效范围 [-32768, 32767]
+error	第 2527 行: 功能块 'DrvTimeIn' 参数 'Mask'的值 65535 超出 INT 有效范围 [-32768, 32767]
+error	第 2553 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2557 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2561 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2565 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2570 行: 功能块 'DrvDO' 参数 'OutputWord' 的值无法在编译期求值为有效常量
+error	第 2588 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2592 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2605 行: 功能块 'PID' 参数 'Setpoint' 的值无法在编译期求值为有效常量
+error	第 2610 行: 功能块 'DrvAO' 参数 'value' 的值无法在编译期求值为有效常量
+error	第 2634 行: 未声明的功能块实例: belowWatch
+error	第 2638 行: 未声明的功能块实例: overWatch
+error	第 2648 行: 未声明的功能块实例: overWatch
+error	第 2658 行: 未声明的功能块实例: belowWatch
+error	第 2669 行: 未声明的功能块实例: passwordVerify
+error	第 2676 行: 未声明的功能块实例: safetyFC
+error	第 2683 行: 未声明的功能块实例: integrityCheck
+error	第 2693 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2698 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2705 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2710 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2715 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2720 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2725 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码
+error	第 2738 行: 功能块 'PID' 参数 'Setpoint' 的值无法在编译期求值为有效常量
+error	第 2743 行: 功能块 'DrvAO' 参数 'value' 的值无法在编译期求值为有效常量
+error	第 2766 行: 未声明的功能块实例: mainTask
+error	第 2769 行: 未声明的功能块实例: ioTask
+error	第 2772 行: 未声明的功能块实例: commTask
+error	第 2778 行: 未声明的功能块实例: paramEngine
+error	第 2789 行: 未声明的变量: y
+error	第 2793 行: 未声明的功能块实例: FakeBlock
+error	第 2797 行: 功能块 'DrvDI' 不接受参数 'wrong_param'，有效参数为: Port, Mask, Action
+error	第 2801 行: 暂不支持数组元素访问或赋值: 'buf[10]'

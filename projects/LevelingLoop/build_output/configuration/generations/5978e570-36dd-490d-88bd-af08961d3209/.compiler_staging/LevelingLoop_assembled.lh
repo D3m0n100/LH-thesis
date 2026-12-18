@@ -1,0 +1,28 @@
+PROGRAM LevelingLoop
+VAR
+    sys0            : System;
+    ai_cylinder     : DrvAI;
+    pid_level       : PID;
+    ao_servo        : DrvAO;
+    LevelingRef     : INT;
+    CylinderPos     : INT;
+    ErrPos          : INT;
+    ServoCmd        : INT;
+END_VAR
+
+sys0(Author := 1, Config := 100, Date := 2601,
+     Version := 1, CycleTime := 1000);
+
+(* 1. 采集调平油缸位移传感器反馈 (±50 mm) *)
+ai_cylinder(NumChannels := 1, InputNum := 0, DivisionNum := 4096);
+
+(* 2. 轨交大型养路机械调平作动器 PID 闭环计算 *)
+pid_level(Setpoint := 50.0, Feedback := 0.0,
+          Kp := 2.4, Ki := 0.35, Kd := 0.08,
+          OutMax := 10.0, OutMin := -10.0,
+          SampleTime := 10, Enable := TRUE, Reset := FALSE);
+
+(* 3. 输出伺服阀驱动电流指令 (含 ±4% 零位死区补偿) *)
+ao_servoPID(channel := 0, value := 0.0);
+
+END_PROGRAM

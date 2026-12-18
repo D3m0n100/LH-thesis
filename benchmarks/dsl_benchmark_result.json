@@ -1,0 +1,127 @@
+{
+  "scale": {
+    "inProcess": [
+      {
+        "blocks": 10,
+        "sourceBytes": 318,
+        "instructionCount": 11,
+        "codeBytes": 350,
+        "medianMs": 125.53,
+        "minMs": 117.49,
+        "maxMs": 160.1,
+        "blocksPerSec": 79.7
+      },
+      {
+        "blocks": 50,
+        "sourceBytes": 1278,
+        "instructionCount": 51,
+        "codeBytes": 953,
+        "medianMs": 122.61,
+        "minMs": 120.44,
+        "maxMs": 169.05,
+        "blocksPerSec": 407.8
+      },
+      {
+        "blocks": 100,
+        "sourceBytes": 2479,
+        "instructionCount": 101,
+        "codeBytes": 1756,
+        "medianMs": 143.44,
+        "minMs": 140.4,
+        "maxMs": 173.39,
+        "blocksPerSec": 697.1
+      },
+      {
+        "blocks": 200,
+        "sourceBytes": 5179,
+        "instructionCount": 201,
+        "codeBytes": 3468,
+        "medianMs": 194.0,
+        "minMs": 182.16,
+        "maxMs": 229.96,
+        "blocksPerSec": 1030.9
+      },
+      {
+        "blocks": 500,
+        "sourceBytes": 13279,
+        "instructionCount": 501,
+        "codeBytes": 8604,
+        "medianMs": 300.15,
+        "minMs": 292.11,
+        "maxMs": 337.83,
+        "blocksPerSec": 1665.8
+      }
+    ],
+    "coldCli": {
+      "blocks": 100,
+      "returnCode": 0,
+      "elapsedMs": 1000.2
+    }
+  },
+  "failClosed": [
+    {
+      "case": "LREAL_type",
+      "rejected": true,
+      "staleCleaned": true,
+      "sourceIntact": true,
+      "elapsedMs": 104.9,
+      "firstError": "第 1 行: LREAL 双精度布局/目标编码未定义，禁止生成控制代码"
+    },
+    {
+      "case": "ARRAY_decl",
+      "rejected": true,
+      "staleCleaned": true,
+      "sourceIntact": true,
+      "elapsedMs": 106.0,
+      "firstError": "第 1 行: 暂不支持数组类型 'ARRAY[0..3]OFINT'，禁止生成控制代码"
+    },
+    {
+      "case": "IF_control_flow",
+      "rejected": true,
+      "staleCleaned": true,
+      "sourceIntact": true,
+      "elapsedMs": 112.16,
+      "firstError": "第 1 行: 暂不支持控制流语句 IfStatement，指令生成拒绝静默跳过，禁止生成控制代码"
+    },
+    {
+      "case": "FOR_loop",
+      "rejected": true,
+      "staleCleaned": true,
+      "sourceIntact": true,
+      "elapsedMs": 110.08,
+      "firstError": "第 1 行: 暂不支持控制流语句 ForStatement，指令生成拒绝静默跳过，禁止生成控制代码"
+    },
+    {
+      "case": "STRING_type",
+      "rejected": true,
+      "staleCleaned": true,
+      "sourceIntact": true,
+      "elapsedMs": 107.55,
+      "firstError": "第 1 行: 暂不支持字符串类型 'STRING'，禁止生成控制代码"
+    },
+    {
+      "case": "Incomplete_FB_FilterBW",
+      "rejected": true,
+      "staleCleaned": true,
+      "sourceIntact": true,
+      "elapsedMs": 110.29,
+      "firstError": "第 1 行: 功能块 'FilterBW' 尚未完善契约定义 (已保存 LM 功能候选证据；LH 固件版本对应的指令、引用和字段布局尚未核实)，禁止生成控制代码"
+    },
+    {
+      "case": "Div_by_zero",
+      "rejected": true,
+      "staleCleaned": true,
+      "sourceIntact": true,
+      "elapsedMs": 111.49,
+      "firstError": "第 1 行: 常量表达式计算错误: 除数不能为0"
+    },
+    {
+      "case": "Int32_overflow",
+      "rejected": true,
+      "staleCleaned": true,
+      "sourceIntact": true,
+      "elapsedMs": 123.01,
+      "firstError": "第 1 行: 常量赋值的值 99999 超出 INT 有效范围 [-32768, 32767]"
+    }
+  ]
+}

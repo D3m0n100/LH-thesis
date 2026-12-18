@@ -1,0 +1,159 @@
+{
+  "scales": [
+    {
+      "blocks": 10,
+      "runs": 5,
+      "sourceBytes": 318,
+      "inProcMedianMs": 107.04,
+      "inProcMeanMs": 113.16,
+      "inProcSdMs": 16.93,
+      "inProcMinMs": 103.75,
+      "inProcMaxMs": 143.31,
+      "inProcSamplesMs": [
+        143.31,
+        103.75,
+        107.32,
+        107.04,
+        104.39
+      ],
+      "inProcBlocksPerSec": 93.4,
+      "coldCliMedianMs": 804.2,
+      "coldCliMeanMs": 796.84,
+      "coldCliSdMs": 27.82,
+      "coldCliMinMs": 763.65,
+      "coldCliMaxMs": 825.42,
+      "coldCliSamplesMs": [
+        804.2,
+        819.13,
+        763.65,
+        825.42,
+        771.82
+      ],
+      "speedupRatio": 7.51
+    },
+    {
+      "blocks": 50,
+      "runs": 5,
+      "sourceBytes": 1278,
+      "inProcMedianMs": 119.33,
+      "inProcMeanMs": 126.84,
+      "inProcSdMs": 17.21,
+      "inProcMinMs": 117.86,
+      "inProcMaxMs": 157.54,
+      "inProcSamplesMs": [
+        157.54,
+        118.25,
+        119.33,
+        117.86,
+        121.21
+      ],
+      "inProcBlocksPerSec": 419.0,
+      "coldCliMedianMs": 814.03,
+      "coldCliMeanMs": 820.68,
+      "coldCliSdMs": 23.96,
+      "coldCliMinMs": 792.91,
+      "coldCliMaxMs": 845.7,
+      "coldCliSamplesMs": [
+        845.51,
+        792.91,
+        814.03,
+        805.26,
+        845.7
+      ],
+      "speedupRatio": 6.82
+    },
+    {
+      "blocks": 100,
+      "runs": 5,
+      "sourceBytes": 2479,
+      "inProcMedianMs": 139.65,
+      "inProcMeanMs": 145.72,
+      "inProcSdMs": 14.68,
+      "inProcMinMs": 136.53,
+      "inProcMaxMs": 171.57,
+      "inProcSamplesMs": [
+        171.57,
+        137.59,
+        136.53,
+        143.25,
+        139.65
+      ],
+      "inProcBlocksPerSec": 716.1,
+      "coldCliMedianMs": 846.31,
+      "coldCliMeanMs": 846.83,
+      "coldCliSdMs": 14.78,
+      "coldCliMinMs": 825.83,
+      "coldCliMaxMs": 863.18,
+      "coldCliSamplesMs": [
+        858.12,
+        825.83,
+        840.72,
+        846.31,
+        863.18
+      ],
+      "speedupRatio": 6.06
+    },
+    {
+      "blocks": 200,
+      "runs": 5,
+      "sourceBytes": 5179,
+      "inProcMedianMs": 184.65,
+      "inProcMeanMs": 202.74,
+      "inProcSdMs": 29.05,
+      "inProcMinMs": 177.93,
+      "inProcMaxMs": 239.13,
+      "inProcSamplesMs": [
+        239.13,
+        184.65,
+        229.32,
+        177.93,
+        182.67
+      ],
+      "inProcBlocksPerSec": 1083.1,
+      "coldCliMedianMs": 882.76,
+      "coldCliMeanMs": 898.67,
+      "coldCliSdMs": 45.95,
+      "coldCliMinMs": 863.3,
+      "coldCliMaxMs": 975.04,
+      "coldCliSamplesMs": [
+        975.04,
+        866.21,
+        882.76,
+        906.08,
+        863.3
+      ],
+      "speedupRatio": 4.78
+    },
+    {
+      "blocks": 500,
+      "runs": 5,
+      "sourceBytes": 13279,
+      "inProcMedianMs": 295.45,
+      "inProcMeanMs": 306.39,
+      "inProcSdMs": 23.68,
+      "inProcMinMs": 282.24,
+      "inProcMaxMs": 334.63,
+      "inProcSamplesMs": [
+        334.63,
+        295.45,
+        282.24,
+        328.79,
+        290.87
+      ],
+      "inProcBlocksPerSec": 1692.3,
+      "coldCliMedianMs": 987.84,
+      "coldCliMeanMs": 992.35,
+      "coldCliSdMs": 23.46,
+      "coldCliMinMs": 968.69,
+      "coldCliMaxMs": 1031.77,
+      "coldCliSamplesMs": [
+        1031.77,
+        987.95,
+        987.84,
+        968.69,
+        985.51
+      ],
+      "speedupRatio": 3.34
+    }
+  ]
+}
